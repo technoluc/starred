@@ -174,6 +174,7 @@
 - [sql](#sql)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
+- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [sublime-text](#sublime-text)
 - [svelte](#svelte)
@@ -1467,6 +1468,7 @@
 
 ## others 
 
+- [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) - Personal AI, On Personal Devices
 - [Suoliman/WindowsCE-car-mod](https://github.com/Suoliman/WindowsCE-car-mod) - 
 - [TeamAuroraOS/AuroraOS](https://github.com/TeamAuroraOS/AuroraOS) - AuroraOS for the 3DS
 - [Dj0-ops/Zelda3-3dsport](https://github.com/Dj0-ops/Zelda3-3dsport) - Zelda: A Link To The past Port for nintento 3DS
@@ -2050,6 +2052,12 @@
 ## stable-diffusion 
 
 - [mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+
+## static-site-generator 
+
+- [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) - Project documentation with Markdown.
+- [rhiokim/flybook](https://github.com/rhiokim/flybook) - :airplane: FlyBook is a simple utility to generate static website such as gh-pages, manual of you projects
+- [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) - GitHub Actions for GitHub Pages 🚀 Deploy static files and publish your site easily. Static-Site-Generators-friendly.
 
 ## statistics 
 
