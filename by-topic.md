@@ -1020,7 +1020,7 @@
 
 - [lxwiq/gba-to-3ds-cia](https://github.com/lxwiq/gba-to-3ds-cia) - Turn GBA ROMs into installable Nintendo 3DS titles (.cia): GBA Virtual Console injects built natively in Rust, in your browser or on the command line. Working saves, RTC, IPS/UPS/BPS patches (Pokemon 
 - [AureoLightz/CitroWaker](https://github.com/AureoLightz/CitroWaker) - An experimental native Wind Waker port for New Nintendo 3DS. Built on SwitchWaker and Aurora, with a GX-to-PICA renderer.
-- [EstebanPdN/dusklight-3ds](https://github.com/EstebanPdN/dusklight-3ds) - Experimental native New Nintendo 3DS port of Twilight Princess, based on Dusklight. Public betas are pre-releases; game data comes from your own disc.
+- [EstebanPdN/twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
 - [EstebanPdN/zelda-alttp-3ds](https://github.com/EstebanPdN/zelda-alttp-3ds) - Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3
 - [EstebanPdN/zelda-tmc-3ds](https://github.com/EstebanPdN/zelda-tmc-3ds) - Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori
 - [ankushKun/3dsDL](https://github.com/ankushKun/3dsDL) - Download files straight onto your Nintendo 3DS from a URL or QR code
