@@ -1049,7 +1049,7 @@
 
 ## ios 
 
-- [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) - An an app that installs Sidestore on iOS 27, fully on-device
+- [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) - An an app similar to iLoader, but fully on-device on iOS 27
 - [Absenti/iBuilder](https://github.com/Absenti/iBuilder) - Build Switch games you own into a native iOS app, on the iPhone itself. Rust chain + .NET iOS app.
 - [filippofinke/sideloop](https://github.com/filippofinke/sideloop) - 📲 Self-hosted service that keeps sideloaded iOS apps signed with a free Apple ID, re-installing them over Wi-Fi before they expire.
 - [cartouche-app/Cartouche](https://github.com/cartouche-app/Cartouche) - Play the Switch games nxnative runs natively on iPhone, iPad and Mac. Cartouche installs, signs, starts and updates them from your own copies, with a free Apple account; Cartouche for Mac builds them.
@@ -1664,7 +1664,7 @@
 - [glebmk/ssh-over-telegram](https://github.com/glebmk/ssh-over-telegram) - 
 - [giano/Telegrammer](https://github.com/giano/Telegrammer) - Manage your device or server using Telegram. Two way communication!
 - [petio-team/petio](https://github.com/petio-team/petio) - Petio Request, Discover, Review
-- [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) - A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
+- [MeshCentral-org/MeshCentral](https://github.com/MeshCentral-org/MeshCentral) - A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
 - [DevToys-app/DevToysMac](https://github.com/DevToys-app/DevToysMac) - DevToys For mac
 - [puppetlabs/puppet](https://github.com/puppetlabs/puppet) - Server automation framework and application
 - [Amstelland-Software-Development/DEVOPS](https://github.com/Amstelland-Software-Development/DEVOPS) - 
