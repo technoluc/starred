@@ -41,6 +41,7 @@
 - [code-quality](#code-quality)
 - [coding](#coding)
 - [command-line](#command-line)
+- [compiler](#compiler)
 - [computer-vision](#computer-vision)
 - [crawler](#crawler)
 - [csharp](#csharp)
@@ -102,6 +103,7 @@
 - [javafx](#javafx)
 - [javascript](#javascript)
 - [jenkins](#jenkins)
+- [jetpack-compose](#jetpack-compose)
 - [json](#json)
 - [jupyter-notebook](#jupyter-notebook)
 - [kotlin](#kotlin)
@@ -289,7 +291,7 @@
 
 ## android-app 
 
-- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Homelab App ios android
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 
 ## ansible 
 
@@ -511,6 +513,8 @@
 
 ## cli 
 
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [dinglebear-ai/rarcane](https://github.com/dinglebear-ai/rarcane) - Rust MCP server and CLI for Arcane Docker/container management, with action-dispatched tools, CLI parity, auth, and plugin packaging.
 - [jo1gi/audiobook-dl](https://github.com/jo1gi/audiobook-dl) - Audiobook CLI downloader
 - [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) - Automate the process of making money online.
@@ -559,6 +563,10 @@
 - [chubin/cheat.sh](https://github.com/chubin/cheat.sh) - the only cheat sheet you need
 - [ibraheemdev/modern-unix](https://github.com/ibraheemdev/modern-unix) - A collection of modern/faster/saner alternatives to common unix commands.
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
+
+## compiler 
+
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 
 ## computer-vision 
 
@@ -679,6 +687,7 @@
 
 ## docker 
 
+- [2hjaito/davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
 - [filippofinke/sideloop](https://github.com/filippofinke/sideloop) - 📲 Self-hosted service that keeps sideloaded iOS apps signed with a free Apple ID, re-installing them over Wi-Fi before they expire.
 - [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) - One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.
 - [new-usemame/Calibre-Web-NextGen](https://github.com/new-usemame/Calibre-Web-NextGen) - Self-host your Calibre ebook library with Docker. Switch from Calibre-Web-Automated (CWA) and keep your books and users. Import books automatically, sync selected shelves to Kobo, track progress with 
@@ -694,6 +703,7 @@
 - [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) - HomeTube is a friendly video downloader managing single video URL into organized content structure for automatic home media server experience.
 - [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.
 - [ChrispyBacon-dev/DockFlare](https://github.com/ChrispyBacon-dev/DockFlare) - DockFlare: Automate Cloudflare Tunnels with Docker Labels
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 - [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) - Modern Docker Management, Designed for Everyone
 - [zamnzim/Libreseerr](https://github.com/zamnzim/Libreseerr) - Libreseerr is a book request management application for Readarr and LazyLibrarian. It provides a simple web interface for users to search for books and request ebook or audiobook downloads similar to 
 - [altstackHQ/altstack-data](https://github.com/altstackHQ/altstack-data) - Open-source alternatives to proprietary SaaS: a tool directory with draft deployment configs and self-hosting guides.
@@ -1003,6 +1013,7 @@
 
 ## home-assistant 
 
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 - [trashbytes/bonbon-strategy](https://github.com/trashbytes/bonbon-strategy) - A Home Assistant strategy which automatically generates a colorful dashboard.
 - [EuleMitKeule/device-tools](https://github.com/EuleMitKeule/device-tools) - 🔧 Home Assistant custom integration for managing devices - rename, reorganize, create virtual devices, and merge multiple devices and entities into one.
 - [hiall-fyi/tado_ce](https://github.com/hiall-fyi/tado_ce) - Tado integration for Home Assistant with local HomeKit control, multi-home support, Smart Valve Control and Weather Compensation. Community-maintained and independent of Tado.
@@ -1052,7 +1063,7 @@
 
 - [2hjaito/davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
 - [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) - An iOS port of iLoader, but fully on-device on iOS 27
-- [Absenti/iBuilder](https://github.com/Absenti/iBuilder) - Build Switch games you own into a native iOS app, on the iPhone itself. Rust chain + .NET iOS app.
+- [Absenti/iBuilder](https://github.com/Absenti/iBuilder) - Build Switch games you own into a native iOS app, on the iPhone/iPad itself. Rust chain + .NET iOS app.
 - [filippofinke/sideloop](https://github.com/filippofinke/sideloop) - 📲 Self-hosted service that keeps sideloaded iOS apps signed with a free Apple ID, re-installing them over Wi-Fi before they expire.
 - [cartouche-app/Cartouche](https://github.com/cartouche-app/Cartouche) - Play the Switch games nxnative runs natively on iPhone, iPad and Mac. Cartouche installs, signs, starts and updates them from your own copies, with a free Apple account; Cartouche for Mac builds them.
 - [matthw-labs/cupola](https://github.com/matthw-labs/cupola) - One app for your self-hosted media stack: Seerr, Radarr, Sonarr, qBittorrent, Jellyfin, Plex, TrueNAS and more. iPhone, Android and Mac. No account, no cloud. Formerly Seekarr.
@@ -1111,6 +1122,10 @@
 
 - [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) - 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or loca
 - [bregman-arie/devops-resources](https://github.com/bregman-arie/devops-resources) - DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP
+
+## jetpack-compose 
+
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 
 ## json 
 
@@ -1214,6 +1229,7 @@
 
 ## llm 
 
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
@@ -1471,6 +1487,7 @@
 
 ## others 
 
+- [eithancrea-true/eshop-u](https://github.com/eithancrea-true/eshop-u) - Wii U eShop Revival with Homebrew content (compatible with Inkay and Nimbus)
 - [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) - Personal AI, On Personal Devices
 - [Suoliman/WindowsCE-car-mod](https://github.com/Suoliman/WindowsCE-car-mod) - 
 - [TeamAuroraOS/AuroraOS](https://github.com/TeamAuroraOS/AuroraOS) - AuroraOS for the 3DS
@@ -1755,6 +1772,7 @@
 
 ## privacy 
 
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [momenbasel/PureMac](https://github.com/momenbasel/PureMac) - Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 - [memstechtips/Winhance](https://github.com/memstechtips/Winhance) - Application designed to optimize, customize and enhance your Windows experience.
@@ -1780,6 +1798,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) - 👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.
 
 ## project-management 
@@ -1801,6 +1820,7 @@
 
 ## python 
 
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - [filippofinke/sideloop](https://github.com/filippofinke/sideloop) - 📲 Self-hosted service that keeps sideloaded iOS apps signed with a free Apple ID, re-installing them over Wi-Fi before they expire.
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust.
 - [ChrispyBacon-dev/DockFlare](https://github.com/ChrispyBacon-dev/DockFlare) - DockFlare: Automate Cloudflare Tunnels with Docker Labels
@@ -1915,7 +1935,7 @@
 ## rust 
 
 - [lxwiq/gba-to-3ds-cia](https://github.com/lxwiq/gba-to-3ds-cia) - Turn GBA ROMs into installable Nintendo 3DS titles (.cia): GBA Virtual Console injects built natively in Rust, in your browser or on the command line. Working saves, RTC, IPS/UPS/BPS patches (Pokemon 
-- [Absenti/iBuilder](https://github.com/Absenti/iBuilder) - Build Switch games you own into a native iOS app, on the iPhone itself. Rust chain + .NET iOS app.
+- [Absenti/iBuilder](https://github.com/Absenti/iBuilder) - Build Switch games you own into a native iOS app, on the iPhone/iPad itself. Rust chain + .NET iOS app.
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 - [dinglebear-ai/rarcane](https://github.com/dinglebear-ai/rarcane) - Rust MCP server and CLI for Arcane Docker/container management, with action-dispatched tools, CLI parity, auth, and plugin packaging.
 - [sebadob/rauthy](https://github.com/sebadob/rauthy) - Single Sign-On Identity & Access Management via OpenID Connect, OAuth 2, PAM
@@ -1950,6 +1970,7 @@
 
 ## self-hosted 
 
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - [shaongitbd/doory](https://github.com/shaongitbd/doory) - Open source canva alternative
 - [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) - Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents
 - [2hjaito/davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
@@ -1965,6 +1986,7 @@
 - [adminsyspro/proxcenter-ui](https://github.com/adminsyspro/proxcenter-ui) - ProxCenter is an alternative to VMware vCenter for Proxmox environments. It provides a modern, intuitive web interface to manage multiple Proxmox VE clusters and Proxmox Backup Server instances from a
 - [Eful97/Pictorium](https://github.com/Eful97/Pictorium) - Dynamic Movie & TV Poster Generator for Stremio & Media Centers
 - [Viren070/AIOStreams](https://github.com/Viren070/AIOStreams) - AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 - [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) - Modern Docker Management, Designed for Everyone
 - [Shoshuo/Prismarr](https://github.com/Shoshuo/Prismarr) - A self-hosted media dashboard unifying Radarr, Sonarr, Prowlarr, Jellyseerr, qBittorrent and TMDb in a single Symfony 8 interface. One search bar across the local library and TMDb, one calendar mergin
 - [altstackHQ/altstack-data](https://github.com/altstackHQ/altstack-data) - Open-source alternatives to proprietary SaaS: a tool directory with draft deployment configs and self-hosting guides.
@@ -2118,6 +2140,7 @@
 - [momenbasel/PureMac](https://github.com/momenbasel/PureMac) - Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 - [leonardob8777-bit/Eagle](https://github.com/leonardob8777-bit/Eagle) - Experimental iOS personalization powered by DarkSword
 - [prehakanson-art/OrivioTVAppleTV](https://github.com/prehakanson-art/OrivioTVAppleTV) - Native SwiftUI tvOS media player — addon + debrid streaming, KSPlayer/FFmpeg/VLC playback, Infuse-style Siri-remote scrubbing, Trakt/TMDB, and Nuvio account sync.
+- [JohnnWi/homelab-project](https://github.com/JohnnWi/homelab-project) - Monitor and control 44 self-hosted services from your phone — native iOS (SwiftUI) and Android (Jetpack Compose) apps.
 - [brillcp/PocketDex](https://github.com/brillcp/PocketDex) - A Pokedex app written in SwiftUI that implements the PokeAPI and a battle engine, using Swift Concurrency, MVVM architecture
 - [hoangdesu/Pokedex-iOS](https://github.com/hoangdesu/Pokedex-iOS) - A Pokedex app for iOS
 - [neyogiry/iOS-Pokedex](https://github.com/neyogiry/iOS-Pokedex) - A simple pokedex app on iOS
